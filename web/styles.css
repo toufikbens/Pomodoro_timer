@@ -87,7 +87,6 @@ input[type="range"] {
 }
 
 [data-tauri-drag-region] {
-  app-region: drag;
   -webkit-app-region: drag;
 }
 
@@ -96,7 +95,6 @@ input,
 select,
 textarea,
 a {
-  app-region: no-drag;
   -webkit-app-region: no-drag;
 }
 
